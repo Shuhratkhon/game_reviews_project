@@ -11,6 +11,16 @@ GAME REVIEWS ANALYSIS PROJECT:
 - CSV (Simple Dataset storage)
 - GitHub (Project hosting)
 
+## ▶️ How to Run:
+```
+pip install -r requirements.txt
+python crawler.py
+python topic_analyzer.py
+python analysis.py
+python model.py
+```
+Datasets are already in the repo, so crawler.py can be skipped.
+
 ## 📊 Key Analysis Process:
 1 - Review Crawling 5 popular Supercell games:
 100 top-liked reviews of each 2024, 2025, 2026
