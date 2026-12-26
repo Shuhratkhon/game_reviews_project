@@ -1,10 +1,11 @@
 GAME REVIEWS ANALYSIS PROJECT:
 
-> Python-based Goggle Play review analysis project
+> Python-based Google Play review analysis project
 
 ## 🛠️ Technologies:
 - Python (Data collection and analysis)
 - Pandas (Data processing)
+- Scikit-learn (Sentiment models)
 - Google Play Scraper (Review crawling)
 - Matplotlib (Data visualization)
 - CSV (Simple Dataset storage)
@@ -23,7 +24,13 @@ ratings of 1-5, rating growth/decline
 4 - Data Visualization:
 generating analytical charts for each game and each year
 
+5 - Sentiment Analysis:
+1-2 stars = negative, 4-5 stars = positive, 3 stars left out.
+Compared Logistic Regression, Naive Bayes and Linear SVM (TF-IDF).
+Best F1-score: tuned Logistic Regression, 0.82 (accuracy 0.84)
+
+![Model comparison](charts/model_comparison.png)
+
 ## 🔮 Future Improvements:
 - More games and review sources
-- Sentiment analysis
 - Advanced NLP topic detection
